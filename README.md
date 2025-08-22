@@ -1,3 +1,6 @@
+create your API key from TMDB 
+My TMDB_API_KEY=**3dbb1072c90005e68984bfdd42685f9c**
+
 # arunproject
 
 A new Flutter project.
